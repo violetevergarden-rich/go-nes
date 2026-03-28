@@ -1,0 +1,33 @@
+*.nes
+!nestest.nes
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage and profiling
+coverage.out
+*.prof
+
+# Local build dirs
+bin/
+dist/
+tmp/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+
+# Local IDE settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.iml
