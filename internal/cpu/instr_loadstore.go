@@ -16,13 +16,13 @@ func (c *CPU) ldy(addr uint16) {
 }
 
 func (c *CPU) sta(addr uint16) {
-	panic("todo")
+	c.Bus.Write(addr,c.AC)
 }
 
 func (c *CPU) stx(addr uint16) {
-	panic("todo")
+	c.Bus.Write(addr,c.X)
 }
 
 func (c *CPU) sty(addr uint16) {
-	panic("todo")
+	c.Bus.Write(addr,c.Y)
 }
